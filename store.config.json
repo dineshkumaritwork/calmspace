@@ -1,0 +1,15 @@
+{
+  "offerId": "templates-app-calmspace",
+  "version": "1.0.0",
+  "free": {
+    "filenames": [
+      "calmspace-1.0.0.apk"
+    ]
+  },
+  "gated": [
+    {
+      "sku": "templates-app-calmspace-source-usd",
+      "filename": "calmspace-1.0.0-source.zip"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "replaceAttrValues": {
+    "#1C252E": "{props.fill}"
+  },
+  "dimensions": false
+}

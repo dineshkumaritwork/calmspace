@@ -1,0 +1,12 @@
+{
+  "projects": {
+    "default": "calmspace"
+  },
+  "targets": {
+    "calmspace": {
+      "hosting": {
+        "app": ["calmspace-app"]
+      }
+    }
+  }
+}
